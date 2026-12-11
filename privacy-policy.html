@@ -1,177 +1,282 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Khonglei Matam</title>
-    <style>
-        body {
-            counter-reset: section;
-            font-family: Roboto, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
-            margin: 2em auto;
-            max-width: 860px;
-            padding: 0 1.5em;
-            line-height: 1.6;
-            color: #111827;
-            background-color: #ffffff;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Khonglei Matam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+    }
 
-        .nav-bar {
-            display: flex;
-            gap: 1.5em;
-            padding-bottom: 1.2em;
-            border-bottom: 2px solid #f1f5f9;
-            margin-bottom: 1.5em;
-        }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
-        .nav-bar a {
-            font-weight: 600;
-            font-size: 0.95rem;
-            color: #64748b;
-            text-decoration: none;
-        }
+    body {
+      counter-reset: section;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
 
-        .nav-bar a.active {
-            color: #0288D1;
-            border-bottom: 2px solid #0288D1;
-            padding-bottom: 0.2em;
-        }
+    a:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
 
-        h1 {
-            margin-top: 0.5em;
-            font-size: 2.1rem;
-            font-weight: 700;
-            color: #0f172a;
-        }
+    .container {
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
 
-        h2 {
-            margin-top: 2.2em;
-            counter-reset: sub-section;
-            font-size: 1.3rem;
-            font-weight: 600;
-            color: #1e293b;
-            border-bottom: 1px solid #e2e8f0;
-            padding-bottom: 0.4em;
-        }
+    header {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(16px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid var(--border);
+    }
 
-        h3 {
-            margin-top: 1.5em;
-            font-size: 1.05rem;
-            font-weight: 600;
-            color: #334155;
-        }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 64px;
+      gap: 16px;
+    }
 
-        h2:before {
-            counter-increment: section;
-            content: counter(section) " - ";
-        }
+    .logo {
+      font-size: 1.2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #4f46e5, #9333ea);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
 
-        h3:before {
-            counter-increment: sub-section;
-            content: counter(section) "." counter(sub-section) " - ";
-        }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      overflow-x: auto;
+      white-space: nowrap;
+      scrollbar-width: none;
+      padding: 6px 2px;
+    }
+    .nav-links::-webkit-scrollbar { display: none; }
 
-        p, li {
-            color: #374151;
-            font-size: 0.98rem;
-        }
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 6px 2px;
+      border-bottom: 2px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .nav-links a:hover { color: var(--primary); }
+    .nav-links a[aria-current="page"] {
+      color: var(--primary);
+      border-bottom-color: var(--primary);
+    }
 
-        ul {
-            padding-left: 1.4em;
-        }
+    main { padding: 48px 0 64px; }
 
-        li {
-            margin-bottom: 0.4em;
-        }
+    .doc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: clamp(24px, 4vw, 44px);
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
 
-        a {
-            color: #0288D1;
-            overflow-wrap: break-word;
-            word-wrap: break-word;
-            text-decoration: none;
-        }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      background: #eef2ff;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.78rem;
+      margin-bottom: 12px;
+      border: 1px solid #e0e7ff;
+    }
 
-        a:hover {
-            text-decoration: underline;
-        }
+    h1 {
+      font-size: clamp(1.85rem, 4vw, 2.4rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
 
-        .contact-box {
-            background-color: #f8fafc;
-            border: 1px solid #e2e8f0;
-            border-left: 4px solid #0288D1;
-            padding: 1.2em;
-            border-radius: 8px;
-            margin-top: 1.5em;
-        }
+    h2 {
+      margin-top: 2.2em;
+      counter-reset: sub-section;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.45em;
+      margin-bottom: 0.8em;
+    }
+    h2::before {
+      counter-increment: section;
+      content: counter(section) ". ";
+      color: var(--primary);
+    }
 
-        .meta-info {
-            font-size: 0.9em;
-            color: #64748b;
-            margin-bottom: 2em;
-        }
-    </style>
+    h3 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      font-size: 1.03rem;
+      font-weight: 700;
+      color: #1e293b;
+    }
+    h3::before {
+      counter-increment: sub-section;
+      content: counter(section) "." counter(sub-section) " ";
+      color: var(--primary);
+    }
+
+    p, li {
+      color: var(--text-muted);
+      font-size: 0.97rem;
+      margin-bottom: 0.8em;
+    }
+
+    ul { padding-left: 1.4em; margin-bottom: 1em; }
+    li { margin-bottom: 0.45em; }
+
+    .doc-card a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .doc-card a:hover { text-decoration: underline; }
+
+    .contact-box {
+      background-color: #f8fafc;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      padding: 1.25em;
+      border-radius: 12px;
+      margin-top: 1em;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 28px 0;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .footer-links a { color: var(--text-muted); text-decoration: none; font-weight: 500; }
+    .footer-links a:hover { color: var(--primary); }
+
+    @media (max-width: 640px) {
+      .footer-content { flex-direction: column; text-align: center; }
+      .footer-links { justify-content: center; }
+    }
+  </style>
 </head>
 <body>
 
-<div class="nav-bar">
-    <a href="index.html ">Khonglei Matam</a>
-    <a href="privacy-policy.html">Privacy Policy</a>
-    <a href="terms.html">Terms & Conditions</a>
-    <a href="refund-policy.html">Refund & Cancellation Policy</a>
-    <a href="contact.html">Contact Us</a>
-</div>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">Khonglei Matam</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="refund-policy.html">Refunds</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<h1>Privacy Policy</h1>
+  <main class="container">
+    <article class="doc-card">
+      <span class="badge">Legal &amp; Compliance</span>
+      <h1>Privacy Policy</h1>
+      <p>Last updated: December 2026</p>
 
-<h2>Scope & General Information</h2>
+      <h2>Scope &amp; General Information</h2>
+      <h3>Privacy Policy Scope</h3>
+      <p>This privacy policy explains the nature, scope, and processing of data for the mobile application <strong>Khonglei Matam (Matam) — Meetei Heritage &amp; Clan Classifier</strong>.</p>
 
-<h3>Privacy Policy Scope</h3>
-<p>This privacy policy explains the nature, scope, and processing of data for the mobile application <strong>Khonglei Matam - Meetei Heritage & Clan Classifier</strong>.</p>
+      <h3>Data Storage &amp; User Privacy</h3>
+      <p>We respect your privacy. <strong>Khonglei Matam does not harvest, track, or sell your personal data.</strong> By default, user-entered tasks, daily habits, calendar reminders, lineage searches, and family trees are saved locally on your device. If you optionally choose to sign in with Google, family tree data and subscription statuses can be securely backed up to encrypted cloud storage strictly for account restoration purposes.</p>
 
-<h3>Data Storage & User Privacy</h3>
-<p>We respect your privacy. <strong>Khonglei Matam does not harvest, track, or sell your personal data.</strong> By default, user-entered tasks, daily habits, calendar reminders, lineage searches, and family trees are saved locally on your device. If you optionally choose to sign in with Google, family tree data and subscription statuses can be securely backed up to encrypted cloud storage strictly for account restoration purposes.</p>
+      <h2>Data Processing &amp; Third-Party Services</h2>
+      <h3>Google Sign-In Authentication</h3>
+      <p>Google Sign-In is used strictly to authenticate your account session and synchronize your optional cloud backups. When you sign in with Google, we receive only your basic profile information (<strong>name, email address, and profile picture</strong>). We do not access or store your Google passwords, personal contacts, or private email contents, and we never share or sell your Google account data to third parties.</p>
 
+      <h3>In-App Subscriptions &amp; Payments</h3>
+      <p>If you purchase a <strong>Khonglei Matam Pro Subscription</strong> (Monthly: ₹50/month, 6-Month: ₹270, or Yearly: ₹510/year), payments are processed securely through our payment gateway partner <strong>BillDesk</strong> and Google Play Store Billing. We do not collect, process, or store payment card numbers, UPI PINs, or net banking passwords on our servers.</p>
 
-<h2>Data Processing & Third-Party Services</h2>
+      <h3>Community Feedback &amp; Missing Surname Submissions</h3>
+      <p>When you submit missing indigenous surnames, clan corrections, or feedback through the in-app community portal, the submitted cultural data is reviewed to enrich the open heritage database. No personal tracking information or device identifiers are shared publicly.</p>
 
-<h3>Google Sign-In Authentication</h3>
-<p>Google Sign-In is used strictly to authenticate your account session and synchronize your optional cloud backups. We do not store your passwords, personal contacts, or private email contents on our servers.</p>
+      <h3>Advertising (Google AdMob)</h3>
+      <p>For users on the free tier, the application uses <strong>Google AdMob</strong> to display advertisements. AdMob may collect anonymous device metrics and advertising IDs in compliance with Google Play and Apple policies to serve non-personalized or personalized ads. Pro subscribers enjoy a completely ad-free experience.</p>
 
-<h3>In-App Subscriptions & Payments</h3>
-<p>If you purchase a <strong>Khonglei Matam Pro Subscription</strong> (Monthly: ₹50/month, 6-Month: ₹270, or Yearly: ₹510/year), payments are processed securely through our payment gateway partner <strong>BillDesk</strong> and Google Play Store Billing. We do not collect, process, or store payment card numbers, UPI PINs, or net banking passwords on our servers.</p>
+      <h2>Intellectual Property &amp; Copyright Policy</h2>
+      <h3>App Content &amp; Trademarks</h3>
+      <p>All software code, brand assets, app logo, UI/UX design elements, and compiled dataset structures within <strong>Khonglei Matam</strong> are protected under applicable intellectual property laws. Unauthorized reproduction, reverse engineering, or distribution of app assets without explicit permission is prohibited.</p>
 
-<h3>Community Feedback & Missing Surname Submissions</h3>
-<p>When you submit missing indigenous surnames, clan corrections, or feedback through the in-app community portal, the submitted cultural data is reviewed to enrich the open heritage database. No personal tracking information or device identifiers are shared publicly.</p>
+      <h3>Heritage Data &amp; Cultural Content Attribution</h3>
+      <p>Genealogical records, Yek Salai (clan) classifications, and historical heritage information in Khonglei Matam are compiled for educational, reference, and cultural preservation purposes. We respect traditional knowledge and heritage sources.</p>
 
-<h3>Advertising (Google AdMob)</h3>
-<p>For users on the free tier, the application uses <strong>Google AdMob</strong> to display advertisements. AdMob may collect anonymous device metrics and advertising IDs in compliance with Google Play and Apple policies to serve non-personalized or personalized ads. Pro subscribers enjoy a completely ad-free experience.</p>
+      <h3>Copyright Infringement &amp; Takedown Requests</h3>
+      <p>If you are a copyright owner or an authorized representative and believe that any content provided within Khonglei Matam infringes upon your rights, please notify our support team at <a href="mailto:latech2299@gmail.com">latech2299@gmail.com</a> and <a href="mailto:sanamaheelainingleechatkanglei@gmail.com">sanamaheelainingleechatkanglei@gmail.com</a> for prompt review and resolution.</p>
 
+      <h2>Your Rights &amp; Data Control</h2>
+      <h3>Data Control, Local Storage &amp; Account Deletion</h3>
+      <p>Since your primary app data is stored on your device, you have full control over your information. You can reset app data or uninstall the application at any time to remove all locally stored data. If you signed in with Google and wish to delete your cloud-backed account data, email <a href="mailto:latech2299@gmail.com">latech2299@gmail.com</a> from your registered email address and we will permanently delete your cloud data within 7 business days.</p>
 
-<h2>Intellectual Property & Copyright Policy</h2>
+      <h2>Contact &amp; Support</h2>
+      <div class="contact-box">
+        <p style="margin-bottom: 4px;">For questions, data deletion requests, or feedback regarding this application or your privacy:</p>
+        <strong>Khonglei Matam App Support (LAtech)</strong><br>
+        Email: <a href="mailto:latech2299@gmail.com">latech2299@gmail.com</a>
+      </div>
+    </article>
+  </main>
 
-<h3>App Content & Trademarks</h3>
-<p>All software code, brand assets, app logo, UI/UX design elements, and compiled dataset structures within <strong>Khonglei Matam</strong> are protected under applicable intellectual property laws. Unauthorized reproduction, reverse engineering, or distribution of app assets without explicit permission is prohibited.</p>
-
-<h3>Heritage Data & Cultural Content Attribution</h3>
-<p>Genealogical records, Yek Salai (clan) classifications, and historical heritage information in Khonglei Matam are compiled for educational, reference, and cultural preservation purposes. We respect traditional knowledge and heritage sources.</p>
-
-<h3>Copyright Infringement & Takedown Requests</h3>
-<p>If you are a copyright owner or an authorized representative and believe that any content provided within Khonglei Matam infringes upon your rights, please send a notification to our support team at <a href="mailto:latech2299@gmail.com">LAtech</a> and <a href="mailto:sanamaheelainingleechatkanglei@gmail.com">Sanamaheelainingleechat</a> for prompt review and resolution.</p>
-
-
-<h2>Your Rights & Data Control</h2>
-
-<h3>Data Control & Local Storage</h3>
-<p>Since your primary app data is stored on your device, you have full control over your information. You can reset app data or uninstall the application at any time to instantly remove all locally stored data.</p>
-
-
-<h2>Contact & Support</h2>
-
-<div class="contact-box">
-    <p>For questions or feedback regarding this application or your privacy, please contact:</p>
-    <strong>Khonglei Matam App Support</strong><br>
-    Email: <a href="mailto:latech2299@gmail.com">LAtech</a>
-</div>
+  <footer>
+    <div class="container footer-content">
+      <p>&copy; 2026 Khonglei Matam / LAtech. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="refund-policy.html">Refund Policy</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </footer>
 
 </body>
 </html>
